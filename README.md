@@ -148,8 +148,7 @@ devops:    [Docker, Git, Linux, GitHub Actions]
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TheDarkKnight2508&show_icons=true&hide_border=true&bg_color=05010d&title_color=00ff41&icon_color=ff2a6d&text_color=e6e6ff&ring_color=00f0ff" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheDarkKnight2508&layout=compact&hide_border=true&bg_color=05010d&title_color=00ff41&text_color=e6e6ff" alt="top langs"/>
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/activity.svg" alt="GitHub contribution matrix and top languages" width="100%"/>
 
 </div>
 
