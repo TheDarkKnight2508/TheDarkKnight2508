@@ -1,34 +1,43 @@
 <!-- Save as README.md in a PUBLIC repo named exactly: TheDarkKnight2508/TheDarkKnight2508
-     Also upload assets/banner.svg to the same repo (main branch). -->
+     Upload the whole /assets folder to the same repo (main branch). -->
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/banner.svg" alt="Atharva Agarwal" width="100%"/>
 
 <a href="https://github.com/TheDarkKnight2508">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00F0FF&background=00000000&center=true&vCenter=true&width=760&lines=%3E+Research+Intern+%40+Samsung+%26+DRDO+alum;%3E+Building+things+that+see%2C+sense+and+move;%3E+Side+quest%3A+a+rocket+that+lands+itself+%F0%9F%9A%80;%3E+git+commit+-m+%22fix%3A+rocket+now+lands%22" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00FF41&background=00000000&center=true&vCenter=true&width=780&lines=%3E+Research+Intern+%40+Samsung+%26+DRDO+alum;%3E+Building+things+that+see%2C+sense+and+move;%3E+Side+quest%3A+a+rocket+that+lands+itself+%F0%9F%9A%80;%3E+git+commit+-m+%22fix%3A+rocket+now+lands%22" alt="typing" />
 </a>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Atharva_Agarwal-00f0ff?style=for-the-badge&logo=linkedin&logoColor=00f0ff&labelColor=0b0014)](https://www.linkedin.com/in/atharva-agarwal-9480a0281/)
-[![Email](https://img.shields.io/badge/Email-atharvaagarwal617@gmail.com-ff2a6d?style=for-the-badge&logo=gmail&logoColor=ff2a6d&labelColor=0b0014)](mailto:atharvaagarwal617@gmail.com)
-![Views](https://komarev.com/ghpvc/?username=TheDarkKnight2508&label=Visitors&color=f5d300&labelColor=0b0014&style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Atharva_Agarwal-00f0ff?style=for-the-badge&logo=linkedin&logoColor=00f0ff&labelColor=05010d)](https://www.linkedin.com/in/atharva-agarwal-9480a0281/)
+[![Email](https://img.shields.io/badge/Email-atharvaagarwal617@gmail.com-ff2a6d?style=for-the-badge&logo=gmail&logoColor=ff2a6d&labelColor=05010d)](mailto:atharvaagarwal617@gmail.com)
+![Views](https://komarev.com/ghpvc/?username=TheDarkKnight2508&label=Visitors&color=00ff41&labelColor=05010d&style=for-the-badge)
+
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/marquee.svg" alt="Tech stack ticker" width="100%"/>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/h-whoami.svg" alt="whoami" height="52"/>
 
-## `> whoami`
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/terminal.svg" alt="Animated terminal" width="100%"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/hud.svg" alt="Stats: CGPA 8.95, 1 patent, 4 papers, 4 roles" width="100%"/>
+
+</div>
 
 ```python
 class Atharva(Engineer):
-    handle   = "TheDarkKnight2508"
-    base     = "Bengaluru, India"
-    school   = "RVCE, B.E. Information Science (CGPA 8.95)"
-    focus    = ["computer vision", "edge AI", "state estimation", "embedded"]
-    patent   = "GuardianGo, AI medical wearable (App. No. 202541086313)"
-    papers   = 4  # ICSE 2025
+    handle = "TheDarkKnight2508"
+    base   = "Bengaluru, India"
+    school = "RVCE, B.E. Information Science (CGPA 8.95)"
+    focus  = ["computer vision", "edge AI", "state estimation", "embedded"]
+    side   = "rocket.land()  # TODO: stop crashing it"
 
     def solve(self, problem):
         while not problem.solved:
@@ -36,31 +45,29 @@ class Atharva(Engineer):
         return self.ship()
 ```
 
----
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/divider.svg" alt="" width="100%"/>
 
-## `> git status`
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/h-projects.svg" alt="ls projects/" height="52"/>
 
-```diff
-+ Samsung Research     vision models + efficient on-device inference
-+ TVC Rocket           STM32 flight control, gimballed solid motor, propulsive landing
-+ Sports x AI          computer vision + GNNs for tennis & football analytics
-+ RVCE                 Placement Coordinator (ISE) + Head of Data-Driven Analysis, Team dhRuVa
-```
-
----
-
-## `> ls projects/`
-
-| Project | What it does | Stack |
-|---|---|---|
-| **GuardianGo** 🩺 | AI medical wearable platform: causal-chain model predicting health outcomes from sleep, medication adherence and steps, plus a threaded medical-history database. **Patent filed.** | `Python` `Flask` `Gemini API` `MongoDB` |
-| **TVC Reusable Rocket** 🚀 | Solid-motor demonstrator with thrust vector control and propulsive landing. Custom fiberglass body, 3D-printed nosecone, landing legs. | `STM32` `C/C++` `PID` `SolidWorks` |
-| **Water-Quality & Trash-Collection Robot** 🌊 | Solar-assisted surface robot: on-device trash detection (88-92% acc.), A* planning, PID conveyor pickup, plus geotagged water-quality sensing and anomaly flagging. | `Python` `TensorFlow` `OpenCV` `ROS` `Arduino` |
-| **Violence Detection** 👁️ | Deep learning on 2000+ videos, 97% accuracy, real-time multi-camera streams. | `TensorFlow` `OpenCV` |
-| [**Churn Prediction API**](https://github.com/TheDarkKnight2508/churn-prediction-api) 📈 | XGBoost model (0.846 ROC-AUC) with a threshold tuned for 72% recall, behind a validated FastAPI endpoint. Dockerized, CI-tested, [live](https://churn-prediction-api-5jzb.onrender.com/docs). | `Python` `FastAPI` `XGBoost` `Docker` |
+<div align="center">
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/card-guardiango.svg" alt="GuardianGo"/></td>
+<td><img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/card-rocket.svg" alt="TVC Reusable Rocket"/></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/card-robot.svg" alt="Trash and Water-Quality Robot"/></td>
+<td><img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/card-violence.svg" alt="Violence Detection"/></td>
+</tr>
+<tr>
+<td><a href="https://github.com/TheDarkKnight2508/churn-prediction-api"><img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/card-churn.svg" alt="Churn Prediction API"/></a></td>
+<td></td>
+</tr>
+</table>
+</div>
 
 <details>
-<summary><b>⚡ Try the churn API live</b></summary>
+<summary><b>⚡ Hit the churn API live</b></summary>
 
 ```bash
 curl -X POST https://churn-prediction-api-5jzb.onrender.com/predict \
@@ -73,7 +80,7 @@ curl -X POST https://churn-prediction-api-5jzb.onrender.com/predict \
        "MonthlyCharges":29.85,"TotalCharges":29.85}'
 ```
 
-The free-tier instance sleeps when idle, so the first call can be slow.
+The free-tier instance sleeps when idle, so the first call can be slow. Interactive docs live at [`/docs`](https://churn-prediction-api-5jzb.onrender.com/docs).
 </details>
 
 <details>
@@ -83,9 +90,9 @@ The free-tier instance sleeps when idle, so the first call can be slow.
 - **E-Commerce Platform:** MERN app for hardware/software products with a custom-services inquiry flow. `MongoDB` `Express` `React` `Node.js`
 </details>
 
----
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/divider.svg" alt="" width="100%"/>
 
-## `> git log`
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/h-log.svg" alt="git log" height="52"/>
 
 ```console
 $ git log --oneline --graph
@@ -107,9 +114,16 @@ $ git log --oneline --graph
 4. *Tactical Intelligence in Football: Formation Matchup Analysis with Graph Neural Networks and Evolutionary Optimization*
 </details>
 
----
+<details>
+<summary><b>🎖️ Leadership</b></summary>
 
-## `> cat stack.yaml`
+- **Student Placement Coordinator, ISE Branch, RVCE:** liaising between students and recruiting companies.
+- **Head of Data-Driven Analysis Vertical, Team dhRuVa:** led the data analytics division of the college's technical team.
+</details>
+
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/divider.svg" alt="" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/h-stack.svg" alt="cat stack.yaml" height="52"/>
 
 ```yaml
 languages: [Python, C, C++, Java, Dart]
@@ -121,55 +135,39 @@ embedded:  [STM32, Arduino, ROS, PID Control, Sensor Fusion]
 devops:    [Docker, Git, Linux, GitHub Actions]
 ```
 
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/divider.svg" alt="" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/h-afk.svg" alt="./off_duty.sh" height="52"/>
+
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0b0014?style=flat-square&logo=python&logoColor=00f0ff)
-![C++](https://img.shields.io/badge/C++-0b0014?style=flat-square&logo=cplusplus&logoColor=ff2a6d)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0b0014?style=flat-square&logo=tensorflow&logoColor=f5d300)
-![OpenCV](https://img.shields.io/badge/OpenCV-0b0014?style=flat-square&logo=opencv&logoColor=00f0ff)
-![FastAPI](https://img.shields.io/badge/FastAPI-0b0014?style=flat-square&logo=fastapi&logoColor=ff2a6d)
-![Flask](https://img.shields.io/badge/Flask-0b0014?style=flat-square&logo=flask&logoColor=f5d300)
-![React](https://img.shields.io/badge/React-0b0014?style=flat-square&logo=react&logoColor=00f0ff)
-![MongoDB](https://img.shields.io/badge/MongoDB-0b0014?style=flat-square&logo=mongodb&logoColor=ff2a6d)
-![Docker](https://img.shields.io/badge/Docker-0b0014?style=flat-square&logo=docker&logoColor=f5d300)
-![STM32](https://img.shields.io/badge/STM32-0b0014?style=flat-square&logo=stmicroelectronics&logoColor=00f0ff)
-![ROS](https://img.shields.io/badge/ROS-0b0014?style=flat-square&logo=ros&logoColor=ff2a6d)
-![Linux](https://img.shields.io/badge/Linux-0b0014?style=flat-square&logo=linux&logoColor=f5d300)
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/afk.svg" alt="Movies, comics, games, music" width="100%"/>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/divider.svg" alt="" width="100%"/>
 
-## `> ./off_duty.sh`
-
-| | |
-|---|---|
-| 🎬 **Movies** | *The Secret Life of Walter Mitty*, *Fight Club*, *The Life of Chuck*, *About Time* |
-| 📚 **Comics** | DC. *Kingdom Come* is a favorite run |
-| 🎮 **Games** | *God of War*, *Sekiro*, *Titanfall 2* |
-| 🎧 **Music** | EDM, pop, rock. If it sounds good, it's in the rotation |
-
----
-
-## `> stats --live`
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/h-stats.svg" alt="stats --live" height="52"/>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TheDarkKnight2508&show_icons=true&hide_border=true&bg_color=0b0014&title_color=00f0ff&icon_color=ff2a6d&text_color=e6e6ff&ring_color=f5d300" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheDarkKnight2508&layout=compact&hide_border=true&bg_color=0b0014&title_color=00f0ff&text_color=e6e6ff" alt="top langs"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=TheDarkKnight2508&show_icons=true&hide_border=true&bg_color=05010d&title_color=00ff41&icon_color=ff2a6d&text_color=e6e6ff&ring_color=00f0ff" alt="stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheDarkKnight2508&layout=compact&hide_border=true&bg_color=05010d&title_color=00ff41&text_color=e6e6ff" alt="top langs"/>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/divider.svg" alt="" width="100%"/>
 
-```bash
-$ sudo hire atharva
-[sudo] password for recruiter: ********
-> Access granted. Let's build something.
-```
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/h-pill.svg" alt="choose_your_pill" height="52"/>
 
 <div align="center">
+<table>
+<tr>
+<td><a href="https://www.linkedin.com/in/atharva-agarwal-9480a0281/"><img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/pill-red.svg" alt="Red pill: LinkedIn"/></a></td>
+<td><a href="mailto:atharvaagarwal617@gmail.com"><img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/pill-blue.svg" alt="Blue pill: Email"/></a></td>
+</tr>
+</table>
 
-**[LinkedIn](https://www.linkedin.com/in/atharva-agarwal-9480a0281/)** · **[Email](mailto:atharvaagarwal617@gmail.com)**
+<sub>Wake up. The build is waiting.</sub>
 
 </div>
