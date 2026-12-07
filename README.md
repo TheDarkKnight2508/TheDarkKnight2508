@@ -27,7 +27,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/hud.svg" alt="Stats: CGPA 8.95, 1 patent, 4 papers, 4 roles" width="100%"/>
+<img src="https://raw.githubusercontent.com/TheDarkKnight2508/TheDarkKnight2508/main/assets/hud.svg" alt="Stats: CGPA 8.95, 1 patent, 1 paper, 4 roles" width="100%"/>
 
 </div>
 
@@ -98,7 +98,7 @@ The free-tier instance sleeps when idle, so the first call can be slow. Interact
 $ git log --oneline --graph
 * 7c1e9a2 (HEAD -> main) Samsung Research: vision models for edge inference     Jul 2026
 * 5b3d0f8 DRDO: AI alternative to the EKF for fighter-jet state estimation      Mar 2026
-* a92c4e1 ICSE 2025: 4 papers on sports CV + GNNs                               Oct 2025
+* a92c4e1 ICSE 2025: LineBot, real-time tennis line calling (CV)             Oct 2025
 * 3e8f7b6 GuardianGo: AI medical wearable, patent filed                         2025
 * d41a09c Samsung PRISM: face enhancement + super-resolution                    May 2025
 * 8f2b5d3 WIRIN Lab: autonomous vehicle navigation + Flask API                  Oct 2024
@@ -106,12 +106,9 @@ $ git log --oneline --graph
 ```
 
 <details>
-<summary><b>📄 Publications (ICSE 2025, New Delhi, with Varenya Thaker)</b></summary>
+<summary><b>📄 Publication (ICSE 2025, New Delhi, with Varenya Thaker)</b></summary>
 
-1. *LineBot: A Lightweight Computer Vision System for Real-Time Line Calling in Resource-Constrained Tennis Environments*
-2. *AI Referee Assistant: Computer Vision System for Automated Micro-Foul Detection in Football*
-3. *Proactive Injury Prevention in Football through 3D Pose Estimation and Gradient Boost Classification*
-4. *Tactical Intelligence in Football: Formation Matchup Analysis with Graph Neural Networks and Evolutionary Optimization*
+*LineBot: A Lightweight Computer Vision System for Real-Time Line Calling in Resource-Constrained Tennis Environments*
 </details>
 
 <details>
